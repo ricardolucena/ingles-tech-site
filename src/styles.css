@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+.gradient-bg {
+  background:
+    radial-gradient(800px circle at 15% 15%, rgba(56,189,248,0.20), transparent 55%),
+    radial-gradient(700px circle at 85% 25%, rgba(99,102,241,0.18), transparent 55%),
+    radial-gradient(900px circle at 50% 85%, rgba(16,185,129,0.12), transparent 55%);
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  backdrop-filter: blur(10px);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-semibold transition;
+}
+
+.btn-primary {
+  @apply btn bg-sky-500 text-slate-950 hover:bg-sky-400;
+}
+
+.btn-ghost {
+  @apply btn bg-white/5 hover:bg-white/10 border border-white/10;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-white/5 border border-white/10;
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-6xl px-4;
+}
+
+.h1 {
+  @apply text-4xl md:text-5xl font-black tracking-tight;
+}
+
+.h2 {
+  @apply text-2xl md:text-3xl font-extrabold tracking-tight;
+}
+
+.p {
+  @apply text-slate-200/85 leading-relaxed;
+}
+
+.link {
+  @apply text-sky-400 hover:text-sky-300 transition;
+}
